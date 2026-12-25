@@ -5,13 +5,83 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alpha Eats</title>
   <style>
-    body { margin: 0; font-family: Georgia, serif; background: #fff; color: #2b1d3a; }
-    header { background: #5b2a86; color: #fff; padding: 48px 24px; }
-    main { padding: 24px; max-width: 600px; }
+    :root {
+      --header-bg: #5b2a86;
+      --header-text: #ffffff;
+      --accent: #f4b942;
+      --page-bg: #faf7f5;
+      --body-text: #2d2d2d;
+      --section-tint: #ede4f5;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: var(--page-bg);
+      color: var(--body-text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--header-bg);
+      color: var(--header-text);
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    main {
+      padding: 24px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    main h2 {
+      color: var(--header-bg);
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 6px;
+    }
+
+    main p {
+      background: var(--section-tint);
+      padding: 16px;
+      border-radius: 8px;
+    }
+
+    a {
+      color: var(--header-bg);
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    @media (min-width: 640px) {
+      main { padding: 40px 24px; }
+    }
   </style>
 </head>
 <body>
-  <header><h1>Alpha Eats</h1><p>Fresh Food Every Day.</p></header>
-  <main><h2>Our Foods</h2><p>Rice, Meat Pies, Beans.</p></main>
+  <header>
+    <h1>Alpha Eats</h1>
+    <p>Fresh Food Every Day.</p>
+  </header>
+  <main>
+    <h2>Our Foods</h2>
+    <p>Rice, Meat Pies, Beans.</p>
+  </main>
 </body>
 </html>
